@@ -1,3 +1,12 @@
+
+# Table of Contents
+
+ - [**Details**](https://github.com/jflexlanoue/CS490/wiki/Backend-API#api-details)
+ - [**Users**](https://github.com/jflexlanoue/CS490/wiki/Backend-API#users)
+ - [**Exams**](https://github.com/jflexlanoue/CS490/wiki/Backend-API#exams)
+ - [**Questions**](https://github.com/jflexlanoue/CS490/wiki/Backend-API#questions)
+ - [**Results**](https://github.com/jflexlanoue/CS490/wiki/Backend-API#results)
+ 
 # API Details
 Root URL: https://web.njit.edu/~glh4/
 
@@ -11,14 +20,6 @@ At a minimum, all endpoints return the following JSON object (referred to below 
   "error": string, optional // If an error occurred, this text describes the error. Unset otherwise.
 }
 ```
-
-[**Users**](https://github.com/jflexlanoue/CS490/wiki/Backend-API#users)
-
-[**Exams**](https://github.com/jflexlanoue/CS490/wiki/Backend-API#exams)
-
-[**Questions**](https://github.com/jflexlanoue/CS490/wiki/Backend-API#questions)
-
-[**Results**](https://github.com/jflexlanoue/CS490/wiki/Backend-API#results)
 
 # Users
 ## Authentication
