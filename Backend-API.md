@@ -88,9 +88,9 @@ Endpoint: exam.php
 
 POST
 
- - title
- - questionIDs[] // comma separated list?
- - released
+ - title: string
+ - questionIDs[] [optional] // comma separated list?
+ - released: bool
 
 Returns
 ```js
