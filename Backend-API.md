@@ -12,7 +12,15 @@ At a minimum, all endpoints return the following JSON object (referred to below 
 }
 ```
 
-# User Handling
+[**Users**](https://github.com/jflexlanoue/CS490/wiki/Backend-API#users)
+
+[**Exams**](https://github.com/jflexlanoue/CS490/wiki/Backend-API#exams)
+
+[**Questions**](https://github.com/jflexlanoue/CS490/wiki/Backend-API#questions)
+
+[**Results**](https://github.com/jflexlanoue/CS490/wiki/Backend-API#results)
+
+# Users
 ## Authentication
 Endpoint: backend_login.php
 
@@ -51,7 +59,7 @@ GET
 
 Standard response object
 
-# Exam Handling
+# Exams
 ## Exam Creation
 Endpoint: exam.php
 
@@ -118,7 +126,7 @@ DELETE
 
 Standard response object
 
-# Question Handling
+# Questions
 ## Question Creation
 Endpoint: question.php
 
@@ -183,7 +191,7 @@ DELETE
 
 Standard response object
 
-## Exam Results
+# Results
 ## Result Creation
 Endpoint: results.php
 
