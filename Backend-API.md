@@ -39,7 +39,7 @@ POST
 ```js
 {
   "authenticated": bool // True if the username and password were correct, false otherwise
-  "UserPermission": int (?) // Instructor or student
+  "permission": string // "instructor" or "student"
 }
 ```
 
