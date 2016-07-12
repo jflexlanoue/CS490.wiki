@@ -21,6 +21,8 @@ At a minimum, all endpoints return the following JSON object (referred to below 
 }
 ```
 
+All DELETE methods expect the ID parameter in the URL (eg exam.php?id=40).
+
 # Users
 ## Authentication
 Endpoint: backend_login.php
