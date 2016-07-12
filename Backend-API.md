@@ -50,7 +50,7 @@ Internal - for testing purposes
 
 **Expects**
 
-GET
+GET/POST
 
  - username
  - password
