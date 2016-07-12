@@ -23,8 +23,6 @@ At a minimum, all endpoints return the following JSON object (referred to below 
 
 All DELETE methods expect the ID parameter in the URL (eg exam.php?id=40).
 
-**All parameters should be lowercase.**
-
 # Users
 ## Authentication
 Endpoint: backend_login.php
@@ -90,8 +88,9 @@ Endpoint: exam.php
 
 POST
 
- - Title
- - QuestionIDs[]
+ - title
+ - questionIDs[]
+ - released
 
 Returns
 ```js
@@ -107,16 +106,16 @@ Endpoint: exam.php
 
 GET
 
- - ID [optional]
+ - id [optional]
 
 Returns
 ```js
 {
 	[ // Array of Exam objects
 		"ID": int,
-		"Title": string,
-		"QuestionIDs": int[],
-		"Released": boolean,
+		"title": string,
+		"questionIDs": int[],
+		"released": boolean,
 	]
 }
 ```
@@ -128,10 +127,10 @@ Endpoint: exam.php
 
 PATCH
 
- - ID
- - Title [optional]
- - QuestionIDs[] [optional]
- - Released [optional]
+ - id
+ - title [optional]
+ - questionIDs[] [optional]
+ - released [optional]
 
 **Returns**
 
@@ -143,7 +142,7 @@ Endpoint: exam.php
 **Expects**
 
 DELETE
- - ID
+ - id
 
 **Returns**
 
@@ -156,8 +155,8 @@ Endpoint: question.php
 **Expects**
 
 POST
- - Question
- - Answer
+ - question
+ - answer
 
 Returns
 
@@ -174,7 +173,7 @@ Endpoint: question.php
 
 GET
 
- - ID [optional]
+ - id [optional]
 
 Returns
 ```js
@@ -194,9 +193,9 @@ Endpoint: question.php
 
 PATCH
 
- - ID
- - Question [optional]
- - Answer [optional]
+ - id
+ - question [optional]
+ - answer [optional]
 
 **Returns**
 
@@ -208,7 +207,7 @@ Endpoint: question.php
 **Expects**
 
 DELETE
- - ID
+ - id
 
 **Returns**
 
@@ -222,13 +221,13 @@ Endpoint: results.php
 
 POST
 
- - StudentID
- - ExamID
- - QuestionID
- - Released
- - Score
- - StudentAnswer
- - Feedback
+ - studentID
+ - examID
+ - questionID
+ - released
+ - score
+ - studentAnswer
+ - feedback
 
 Returns
 
@@ -245,10 +244,10 @@ Endpoint: results.php
 
 GET
 
- - StudentID [optional]
- - QuestionID [optional]
- - ExamID [optional]
- - Expand [optional]
+ - studentID [optional]
+ - questionID [optional]
+ - examID [optional]
+ - expand [optional]
 	 - Bool. If set to true, return object will also include the full Question and CorrectAnswer text
 
 *Requires at least one argument*
@@ -278,13 +277,13 @@ Endpoint: results.php
 
 PATCH
 
- - ID
- - StudentID [optional] **Should we allow editing this?**
- - ExamID [optional] **Should we allow editing this?**
- - QuestionID [optional] **Should we allow editing this?**
- - Score [optional]
- - StudentAnswer [optional]
- - Feedback [optional]
+ - id
+ - studentID [optional] **Should we allow editing this?**
+ - examID [optional] **Should we allow editing this?**
+ - questionID [optional] **Should we allow editing this?**
+ - score [optional]
+ - studentAnswer [optional]
+ - feedback [optional]
 
 **Returns**
 
@@ -297,7 +296,7 @@ Endpoint: results.php
 
 DELETE
 
- - ID
+ - id
 
 **Returns**
 
