@@ -247,9 +247,9 @@ Endpoint: results.php
 PATCH
 
  - ID
- - StudentID [optional] (Should we allow editing this?)
- - ExamID [optional] (Should we allow editing this?)
- - QuestionID [optional] (Should we allow editing this?)
+ - StudentID [optional] **Should we allow editing this?**
+ - ExamID [optional] **Should we allow editing this?**
+ - QuestionID [optional] **Should we allow editing this?**
  - Score [optional]
  - StudentAnswer [optional]
  - Feedback [optional]
