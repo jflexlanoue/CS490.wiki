@@ -217,7 +217,7 @@ GET
  - QuestionID [optional]
  - ExamID [optional]
  - Expand [optional]
-	 - Bool. If set to true, return object will also include the full Question object and the complete correct answer
+	 - Bool. If set to true, return object will also include the full Question and CorrectAnswer text
 
 *Requires at least one argument*
 
@@ -231,8 +231,10 @@ Returns
 		"Score": float?,
 		"StudentAnswer": string,
 		"Feedback": string,
-		"Question": Question object
-		"CorrectAnswer": Answer object
+
+		// Only set if *Expand* was set to true
+		"Question": string,
+		"CorrectAnswer": string,
 	]
 }
 ```
