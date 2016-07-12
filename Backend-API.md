@@ -194,6 +194,7 @@ POST
  - StudentID
  - ExamID
  - QuestionID
+ - Released
  - Score
  - StudentAnswer
  - Feedback
