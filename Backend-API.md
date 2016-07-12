@@ -60,6 +60,24 @@ GET/POST
 
 Standard response object
 
+## Session testing
+Endpoint: session_info.php
+
+Internal - for testing purposes
+
+**Expects**
+
+GET
+
+**Returns**
+```js
+{
+	"username": string,
+	"authenticated": bool,
+	"permission": string
+}
+```
+
 # Exams
 ## Exam Creation
 Endpoint: exam.php
