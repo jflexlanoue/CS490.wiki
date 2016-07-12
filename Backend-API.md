@@ -52,9 +52,9 @@ Internal - for testing purposes
 
 GET/POST
 
- - username
- - password
- - permission
+ - username: string
+ - password: string
+ - permission: string - "student" or "instructor"
 
 **Returns**
 
