@@ -274,7 +274,8 @@ Endpoint: results.php
 **Expects**
 
 DELETE
-    ID
+
+ - ID
 
 **Returns**
 
