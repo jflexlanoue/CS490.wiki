@@ -58,8 +58,10 @@ Endpoint: exam.php
 **Expects**
 
 POST
-    Title
-    QuestionIDs[]
+
+ - Title
+ - QuestionIDs[]
+
 Returns
 ```js
 {
@@ -73,7 +75,9 @@ Endpoint: exam.php
 **Expects**
 
 GET
-    ID [optional]
+
+ - ID [optional]
+
 Returns
 ```js
 {
@@ -92,10 +96,11 @@ Endpoint: exam.php
 **Expects**
 
 PATCH
-    ID
-    Title [optional]
-    QuestionIDs[] [optional]
-    Released [optional]
+
+ - ID
+ - Title [optional]
+ - QuestionIDs[] [optional]
+ - Released [optional]
 
 **Returns**
 
@@ -107,7 +112,7 @@ Endpoint: exam.php
 **Expects**
 
 DELETE
-    ID
+ - ID
 
 **Returns**
 
@@ -120,8 +125,9 @@ Endpoint: question.php
 **Expects**
 
 POST
-    Question
-    Answer
+ - Question
+ - Answer
+
 Returns
 
 ```js
@@ -136,7 +142,9 @@ Endpoint: question.php
 **Expects**
 
 GET
-    ID [optional]
+
+ - ID [optional]
+
 Returns
 ```js
 {
@@ -154,9 +162,10 @@ Endpoint: question.php
 **Expects**
 
 PATCH
-    ID
-    Question [optional]
-    Answer [optional]
+
+ - ID
+ - Question [optional]
+ - Answer [optional]
 
 **Returns**
 
@@ -168,9 +177,84 @@ Endpoint: question.php
 **Expects**
 
 DELETE
+ - ID
+
+**Returns**
+
+Standard response object
+
+## Exam Results
+## Result Creation
+Endpoint: results.php
+
+**Expects**
+
+POST
+
+ - StudentID
+ - QuestionID
+ - Score
+ - StudentAnswer
+
+Returns
+
+```js
+{
+    ID
+}
+```
+
+## Result Retrieval
+Endpoint: results.php
+
+**Expects**
+
+GET
+    ID [optional]
+Returns
+```js
+{
+	[ // Array of Question objects
+		"ID": int,
+		"Question": string,
+		"Answer": string,
+	]
+}
+```
+
+## Result Editing
+Endpoint: results.php
+
+**Expects**
+
+PATCH
+    ID
+    Question [optional]
+    Answer [optional]
+
+**Returns**
+
+Standard response object
+
+## Result Deletion
+Endpoint: results.php
+
+**Expects**
+
+DELETE
     ID
 
 **Returns**
 
 Standard response object
+
+GetExamResults
+Expects
+POST
+    ExamID [optional]
+    StudentID [optional]
+    Must pass at least one
+Returns
+    [QuestionID, Question, StudentAnswer, CorrectAnswer, Score, Feedback]
+
 
