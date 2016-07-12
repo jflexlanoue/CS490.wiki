@@ -192,9 +192,11 @@ Endpoint: results.php
 POST
 
  - StudentID
+ - ExamID
  - QuestionID
  - Score
  - StudentAnswer
+ - Feedback
 
 Returns
 
@@ -210,14 +212,27 @@ Endpoint: results.php
 **Expects**
 
 GET
-    ID [optional]
+
+ - StudentID [optional]
+ - QuestionID [optional]
+ - ExamID [optional]
+ - Expand [optional]
+	 - Bool. If set to true, return object will also include the full Question object and the complete correct answer
+
+*Requires at least one argument*
+
 Returns
 ```js
 {
-	[ // Array of Question objects
+	[ // Array of Result objects
 		"ID": int,
-		"Question": string,
-		"Answer": string,
+		"StudentID": int,
+		"QuestionID": int,
+		"Score": float?,
+		"StudentAnswer": string,
+		"Feedback": string,
+		"Question": Question object
+		"CorrectAnswer": Answer object
 	]
 }
 ```
@@ -228,9 +243,14 @@ Endpoint: results.php
 **Expects**
 
 PATCH
-    ID
-    Question [optional]
-    Answer [optional]
+
+ - ID
+ - StudentID [optional] (Should we allow editing this?)
+ - ExamID [optional] (Should we allow editing this?)
+ - QuestionID [optional] (Should we allow editing this?)
+ - Score [optional]
+ - StudentAnswer [optional]
+ - Feedback [optional]
 
 **Returns**
 
@@ -247,14 +267,4 @@ DELETE
 **Returns**
 
 Standard response object
-
-GetExamResults
-Expects
-POST
-    ExamID [optional]
-    StudentID [optional]
-    Must pass at least one
-Returns
-    [QuestionID, Question, StudentAnswer, CorrectAnswer, Score, Feedback]
-
 
