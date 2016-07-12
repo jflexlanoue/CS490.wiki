@@ -89,7 +89,7 @@ Endpoint: exam.php
 POST
 
  - title
- - questionIDs[]
+ - questionIDs[] (comma separated list?)
  - released
 
 Returns
