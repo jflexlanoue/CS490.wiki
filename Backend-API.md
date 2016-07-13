@@ -243,6 +243,7 @@ Endpoint: results.php
 
 GET
 
+ - id [optional]
  - studentID [optional]
  - questionID [optional]
  - examID [optional]
