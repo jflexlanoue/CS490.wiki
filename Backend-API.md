@@ -224,7 +224,6 @@ POST
  - studentID
  - examID
  - questionID
- - released
  - score
  - studentAnswer
  - feedback
