@@ -22,7 +22,7 @@ At a minimum, all endpoints return the following JSON object (referred to below 
 }
 ```
 
-The return types specified below are not currently accurate. I'll update everything soon. Array results look like this, rather than what's specified below:
+The return types specified below are not quite accurate. My objects are serializing somewhat oddly - particularly for arrays. Array results look like the following snippet, rather than the standard notation used in the documentation below.
 
 ```js
 {
