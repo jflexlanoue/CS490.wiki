@@ -62,13 +62,11 @@ POST
 ```
 
 ## User creation
-Endpoint: backend_create_user.php
-
-Internal - for testing purposes
+Endpoint: user.php
 
 **Expects**
 
-GET/POST
+POST
 
  - username: string
  - password: string
@@ -77,6 +75,35 @@ GET/POST
 **Returns**
 
 Standard response object
+
+## User editing
+Endpoint: user.php
+
+**Expects**
+
+PATCH
+
+ - id: int
+ - password: string [optional]
+ - permission: string [optional] - "student" or "instructor"
+
+**Returns**
+
+Standard response object
+
+## User deletion
+Endpoint: user.php
+
+**Expects**
+
+DELETE
+
+ - id: int
+
+**Returns**
+
+Standard response object
+
 
 ## Session testing
 Endpoint: session_info.php
