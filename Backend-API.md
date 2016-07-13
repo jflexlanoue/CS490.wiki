@@ -18,6 +18,22 @@ At a minimum, all endpoints return the following JSON object (referred to below 
 {
   "success": bool // True if action was successful, false if there was an error
   "error": string, optional // If an error occurred, this text describes the error. Unset otherwise.
+  "result": object // Result of the query
+}
+```
+
+The return types specified below are not currently accurate. I'll update everything soon. Array results look like this, rather than what's specified below:
+
+```js
+{
+  "success": true,
+  "result": {
+    "1": {
+      "id": "1",
+      "question": "What is Java",
+      "answer": "Java is a programming language"
+    }
+  }
 }
 ```
 
