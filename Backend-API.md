@@ -43,6 +43,7 @@ All DELETE methods expect the ID parameter in the URL rather than the body (eg e
 ## Authentication
 Endpoint: backend_login.php
 
+Creates a session that may be inspected using the `session_info.php` endpoint.
 *Test username and password: admin, admin*
 
 **Expects**
