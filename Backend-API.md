@@ -140,7 +140,7 @@ POST
 Returns
 ```js
 {
-    ID
+    id
 }
 ```
 
@@ -157,7 +157,7 @@ Returns
 ```js
 {
 	[ // Array of Exam objects
-		"ID": int,
+		"id": int,
 		"title": string,
 		"questionIDs": int[],
 		"released": boolean,
@@ -207,7 +207,7 @@ Returns
 
 ```js
 {
-    ID
+    id
 }
 ```
 
