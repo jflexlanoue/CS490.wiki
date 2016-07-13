@@ -292,9 +292,6 @@ Requires zero or **exactly one** ID from the following list:
  - studentID [optional]
  - questionID [optional]
  - examID [optional]
-
-Thinking about removing:
-
  - expand [optional]
 	 - Bool. If set to true, return object will also include the full Question and CorrectAnswer text
 
