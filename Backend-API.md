@@ -37,7 +37,7 @@ The return types specified below are not quite accurate. My objects are serializ
 }
 ```
 
-All DELETE methods expect the ID parameter in the URL (eg exam.php?id=40).
+All DELETE methods expect the ID parameter in the URL rather than the body (eg exam.php?id=40). POST and PATCH methods both expect their parameters in the body. (Putting parameters into the URL may work, but is untested.)
 
 # Users
 ## Authentication
