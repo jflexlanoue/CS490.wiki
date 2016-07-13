@@ -179,9 +179,9 @@ Returns
 ```js
 {
 	[ // Array of Question objects
-		"ID": int,
-		"Question": string,
-		"Answer": string,
+		"id": int,
+		"question": string,
+		"answer": string,
 	]
 }
 ```
@@ -233,7 +233,7 @@ Returns
 
 ```js
 {
-    ID
+    id
 }
 ```
 
@@ -256,16 +256,16 @@ Returns
 ```js
 {
 	[ // Array of Result objects
-		"ID": int,
-		"StudentID": int,
-		"QuestionID": int,
-		"Score": float?,
-		"StudentAnswer": string,
-		"Feedback": string,
+		"id": int,
+		"studentID": int,
+		"questionID": int,
+		"score": float?,
+		"studentAnswer": string,
+		"feedback": string,
 
 		// Only set if *Expand* was set to true
-		"Question": string,
-		"CorrectAnswer": string,
+		"question": string,
+		"correctAnswer": string,
 	]
 }
 ```
