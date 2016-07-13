@@ -286,7 +286,7 @@ Endpoint: results.php
 
 GET
 
-Requires **exactly one** ID from the following list:
+Requires zero or **exactly one** ID from the following list:
 
  - id [optional]
  - studentID [optional]
