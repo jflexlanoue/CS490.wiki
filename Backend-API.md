@@ -243,14 +243,15 @@ Endpoint: results.php
 
 GET
 
+Requires **exactly one** ID from the following list:
+
  - id [optional]
  - studentID [optional]
  - questionID [optional]
  - examID [optional]
+
  - expand [optional]
 	 - Bool. If set to true, return object will also include the full Question and CorrectAnswer text
-
-*Requires at least one argument*
 
 Returns
 ```js
