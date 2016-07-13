@@ -323,9 +323,9 @@ Endpoint: results.php
 PATCH
 
  - id
- - studentID [optional] **Should we allow editing this?**
- - examID [optional] **Should we allow editing this?**
- - questionID [optional] **Should we allow editing this?**
+ - studentID [optional]
+ - examID [optional]
+ - questionID [optional]
  - score [optional]
  - studentAnswer [optional]
  - feedback [optional]
