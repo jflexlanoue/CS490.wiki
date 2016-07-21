@@ -39,6 +39,8 @@ The return types specified below are not quite accurate. My objects are serializ
 
 All DELETE methods expect the ID parameter in the URL rather than the body (eg exam.php?id=40). POST and PATCH methods both expect their parameters in the body. (Putting parameters into the URL may work, but is untested.)
 
+While the API prefers POST for object creation, PATCH for editing, and DELETE for deletion, all of these may be overridden by setting the `method` parameter. For example, rather than using a PATCH to edit a user, one may call the following endpoint: `https://web.njit.edu/~glh4/user.php?method=patch&id=5&permission=instructor`.
+
 # Users
 ## Authentication
 Endpoint: backend_login.php
