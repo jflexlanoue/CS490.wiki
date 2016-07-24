@@ -263,7 +263,7 @@ Standard response object
 
 # Results
 ## Result Creation
-Endpoint: results.php
+Endpoint: result.php
 
 **Expects**
 
