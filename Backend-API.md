@@ -285,7 +285,7 @@ Returns
 ```
 
 ## Result Retrieval
-Endpoint: results.php
+Endpoint: result.php
 
 **Expects**
 
@@ -319,7 +319,7 @@ Returns
 ```
 
 ## Result Editing
-Endpoint: results.php
+Endpoint: result.php
 
 **Expects**
 
@@ -338,7 +338,7 @@ PATCH
 Standard response object
 
 ## Result Deletion
-Endpoint: results.php
+Endpoint: result.php
 
 **Expects**
 
