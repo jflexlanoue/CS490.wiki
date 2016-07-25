@@ -248,6 +248,7 @@ Endpoint: question.php
 POST
  - question
  - answer
+ - points
 
 Returns
 
@@ -273,6 +274,7 @@ Returns
 		"id": int,
 		"question": string,
 		"answer": string,
+                "points": int
 	]
 }
 ```
@@ -287,6 +289,7 @@ PATCH
  - id
  - question [optional]
  - answer [optional]
+ - points [optional]
 
 **Returns**
 
