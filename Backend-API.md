@@ -180,7 +180,7 @@ Endpoint: exam.php
 POST
 
  - title: string
- - questionIDs[] [optional] // comma separated list?
+ - [questionID;score] [optional] // Comma-separated array of question IDs and scores. QuestionID and score should be separated by a semicolon
  - released: bool
 
 Returns
@@ -220,7 +220,7 @@ PATCH
 
  - id
  - title [optional]
- - questionIDs[] [optional]
+ - [questionID;score] [optional] // Comma-separated array of question IDs and scores. QuestionID and score should be separated by a semicolon
  - released [optional]
 
 **Returns**
