@@ -266,6 +266,11 @@ Endpoint: question.php
 GET
 
  - id [optional]
+ - minScore [optional]
+ - maxScore [optional]
+ - search [optional]
+ - orderby [optional] // Can be "name", "score"
+ - order [optional] // Can be asc, desc
 
 Returns
 ```js
