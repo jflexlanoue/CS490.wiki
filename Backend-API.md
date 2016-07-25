@@ -81,6 +81,49 @@ POST
 
 Standard response object
 
+## Current user
+Endpoint: user.php
+
+**Expects**
+
+GET
+
+**Returns**
+
+```js
+{
+    "id": int
+    "username": string
+    "permission": string
+}
+```
+
+## User list
+Endpoint: user.php
+
+**Expects**
+
+GET
+
+ - all = true
+
+**Returns**
+
+Array of users (see Current user function above)
+
+## Specific user
+Endpoint: user.php
+
+**Expects**
+
+GET
+
+ - id
+
+**Returns**
+
+User (see Current user function above)
+
 ## User editing
 Endpoint: user.php
 
