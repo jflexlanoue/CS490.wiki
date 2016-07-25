@@ -11,7 +11,7 @@ Example: https://web.njit.edu/~jl366/?p=exam.php
 Forwards All GET and POST Parameters to backend API
 https://web.njit.edu/~glh4/{{GET p}}
 
-Grade.php
+## Grade.php
 
 Required PARAMETER: GET examid
 Example: https://web.njit.edu/~jl366/grade.php?examid=1
