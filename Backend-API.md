@@ -249,6 +249,7 @@ POST
  - question
  - answer
  - points
+ - properties [optional] // Comma separated list of strings
 
 Returns
 
