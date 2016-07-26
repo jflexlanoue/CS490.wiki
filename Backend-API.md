@@ -266,10 +266,10 @@ Endpoint: question.php
 GET
 
  - id [optional]
- - minScore [optional]
- - maxScore [optional]
+ - minPoints [optional]
+ - maxPoints [optional]
  - search [optional]
- - orderby [optional] // Can be "name", "score"
+ - orderby [optional] // Can be any question field (id, question, answer, points)
  - order [optional] // Can be asc, desc
 
 Returns
