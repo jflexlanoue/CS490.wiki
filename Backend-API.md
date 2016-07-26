@@ -342,9 +342,37 @@ Endpoint: result.php
 
 GET
 
-Requires zero or **exactly one** ID from the following list:
-
  - id [optional]
+ - expand [optional]
+	 - Bool. If set to true, return object will also include the full Question and CorrectAnswer text
+
+Returns
+```js
+{
+	[ // Array of Result objects
+		"id": int,
+		"studentID": int,
+		"questionID": int,
+		"score": float?,
+		"studentAnswer": string,
+		"feedback": string,
+
+		// Only set if *Expand* was set to true
+		"question": string,
+		"correctAnswer": string,
+	]
+}
+```
+
+## Result Retrieval
+Endpoint: result.php
+
+**Expects**
+
+GET
+
+Requires at least one ID from the following list:
+
  - studentID [optional]
  - questionID [optional]
  - examID [optional]
