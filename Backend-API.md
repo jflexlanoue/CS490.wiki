@@ -266,6 +266,26 @@ Endpoint: question.php
 GET
 
  - id [optional]
+
+Returns
+```js
+{
+	[ // Array of Question objects
+		"id": int,
+		"question": string,
+		"answer": string,
+                "points": int
+	]
+}
+```
+
+## Question Filtering
+Endpoint: question.php
+
+**Expects**
+
+GET
+
  - minPoints [optional]
  - maxPoints [optional]
  - search [optional]
