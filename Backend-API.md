@@ -248,6 +248,7 @@ Endpoint: question.php
 POST
  - question
  - answer
+ - [test cases] // Comma separated list of test cases; each test case is a semicolon separated list of strings
  - points
  - properties [optional] // Comma separated list of strings
 
@@ -276,6 +277,7 @@ Returns
 		"question": string,
 		"answer": string,
 		"properties": [string],
+		"testcases": [[string]],
 		"points": int
 	]
 }
@@ -302,6 +304,7 @@ Returns
 		"question": string,
 		"answer": string,
 		"properties": [string],
+		"testcases": [[string]],
 		"points": int
 	]
 }
@@ -317,6 +320,7 @@ PATCH
  - id
  - question [optional]
  - answer [optional]
+ - [test cases] // Comma separated list of test cases; each test case is a semicolon separated list of strings
  - points [optional]
  - properties [optional] // Comma separated list of strings
 
