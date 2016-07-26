@@ -318,6 +318,7 @@ PATCH
  - question [optional]
  - answer [optional]
  - points [optional]
+ - properties [optional] // Comma separated list of strings
 
 **Returns**
 
