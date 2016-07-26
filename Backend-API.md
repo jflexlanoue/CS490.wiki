@@ -248,7 +248,7 @@ Endpoint: question.php
 POST
  - question
  - answer
- - [test cases] // Comma separated list of test cases; each test case is a semicolon separated list of strings (eg 0,0;2,4;200,400;)
+ - [test cases] // Comma separated list of test cases; each test case is a semicolon separated list of strings (eg 0,0;2,4;200,400)
  - points
  - properties [optional] // Comma separated list of strings
 
