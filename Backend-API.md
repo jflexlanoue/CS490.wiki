@@ -274,7 +274,8 @@ Returns
 		"id": int,
 		"question": string,
 		"answer": string,
-                "points": int
+		"properties": [string],
+		"points": int
 	]
 }
 ```
@@ -299,7 +300,8 @@ Returns
 		"id": int,
 		"question": string,
 		"answer": string,
-                "points": int
+		"properties": [string],
+		"points": int
 	]
 }
 ```
