@@ -180,7 +180,7 @@ Endpoint: exam.php
 POST
 
  - title: string
- - questionIDs: [questionID:score] [optional] // Comma-separated array of question IDs and scores. QuestionID and score should be separated by a colon. Score is optional and may be omitted. Eg `questionIDs = 32:10,39,34:20` sets the score for question id 32 to 10, does not set an override for question id 39, and uses a point value of 20 for question id 34.
+ - questionIDs: [questionID:points] [optional] // Comma-separated array of question IDs and point overrides. QuestionID and points should be separated by a colon. Points is optional and may be omitted. Eg `questionIDs = 32:10,39,34:20` sets the point override for question id 32 to 10, does not set an override for question id 39, and uses a point value of 20 for question id 34.
  - released: bool
 
 Returns
@@ -205,7 +205,10 @@ Returns
 	[ // Array of Exam objects
 		"id": int,
 		"title": string,
-		"questionIDs": int[],
+		"ownExamquestion": [{
+			"points": int, // score override
+			"question": question // question object with question, answer, points fields 
+			}]
 		"released": boolean,
 	]
 }
@@ -220,7 +223,7 @@ PATCH
 
  - id
  - title [optional]
- - questionIDs: [questionID:score] [optional] // Comma-separated array of question IDs and scores. QuestionID and score should be separated by a colon. Score is optional and may be omitted. For example, see exam creation function.
+ - questionIDs: [questionID:points] [optional] // Comma-separated array of question IDs and point overrides. QuestionID and points should be separated by a colon. Points is optional and may be omitted. For example, see exam creation function.
  - released [optional]
 
 **Returns**
