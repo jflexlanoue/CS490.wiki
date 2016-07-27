@@ -351,10 +351,10 @@ POST
  - studentID
  - examID
  - questionID
- - score
+ - score [optional]
  - studentAnswer
- - feedback
- - executionResult
+ - feedback [optional]
+ - executionResult [optional]
 
 Returns
 
