@@ -354,6 +354,7 @@ POST
  - score
  - studentAnswer
  - feedback
+ - executionResult
 
 Returns
 
@@ -384,6 +385,7 @@ Returns
 		"score": float?,
 		"studentAnswer": string,
 		"feedback": string,
+		"executionResult": string,
 
 		// Only set if *Expand* was set to true
 		"question": string,
@@ -417,6 +419,7 @@ Returns
 		"score": float?,
 		"studentAnswer": string,
 		"feedback": string,
+		"executionResult": string,
 
 		// Only set if *Expand* was set to true
 		"question": string,
@@ -439,6 +442,7 @@ PATCH
  - score [optional]
  - studentAnswer [optional]
  - feedback [optional]
+ - executionResult [optional]
 
 **Returns**
 
