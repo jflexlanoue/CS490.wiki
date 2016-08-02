@@ -42,6 +42,9 @@ While the API prefers POST for object creation, PATCH for editing, and DELETE fo
 
 All DELETE methods expect the ID parameter in the URL rather than the body (eg exam.php?id=40). POST and PATCH methods both expect their parameters in the body.
 
+## API Key
+There are some instances where privileged actions must be taken on behalf of a student. A good example is exam grading. For these cases, the request parameter `APIKEY` is supported on all backend endpoints. Set this parameter to a valid API key to gain instructor-level permissions for a single request. The API key is currently hardcoded to the value `kX7mMZkMOvSYOCWyjI6jPUEtGuquNsKBPHkY0UR6M56N2iLtk3U4Qrb4G20HWIH`.
+
 # Users
 ## Authentication
 Endpoint: backend_login.php
